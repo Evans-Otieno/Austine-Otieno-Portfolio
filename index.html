@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Austine Otieno Owiti | Security, Forensics &amp; Web Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Bar -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">
+        <span class="brand-badge">AO</span>
+        <span class="brand-name">Austine Otieno Owiti</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">Profile</a></li>
+        <li><a href="#skills" class="nav-link">Capabilities</a></li>
+        <li><a href="#projects" class="nav-link">Work &amp; Research</a></li>
+        <li><a href="#career" class="nav-link">Roadmap</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle light and dark theme" title="Switch Theme">
+          &#9790;
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Reach out &#8599;</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (Flipped Visual Left / Copy Right) -->
+    <section id="home" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-visual">
+            <div class="shield-card">
+              <div class="floating-orb" aria-hidden="true"></div>
+              <div class="status-pill top-right">
+                <span class="status-dot"></span> Security &amp; forensics track
+              </div>
+
+              <div class="radar-ring">
+                <svg class="shield-svg" viewBox="0 0 120 140" role="img" aria-label="Sky blue security shield emblem">
+                  <defs>
+                    <linearGradient id="skyShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#0284c7" />
+                      <stop offset="100%" stop-color="#38bdf8" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M60 10 L110 30 V68 C110 102 88 124 60 134 C32 124 10 102 10 68 V30 L60 10 Z" fill="url(#skyShieldGrad)" />
+                  <circle cx="60" cy="60" r="11" fill="#ffffff" />
+                  <rect x="55" y="66" width="10" height="24" rx="4" fill="#ffffff" />
+                </svg>
+              </div>
+
+              <div class="status-pill bottom-right">
+                JOOUST &bull; Year 2
+              </div>
+
+              <div class="stat-badge bottom-left">
+                <strong>BSc</strong>
+                <span>Security &amp; Forensics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-content">
+            <p class="eyebrow">Computer Security &amp; Forensics</p>
+            <h1 class="hero-title">Austine<br>Otieno Owiti</h1>
+            <p class="hero-subtitle">Aspiring Cybersecurity Professional | Computer Security and Forensics Student | Web Developer | Technology Enthusiast</p>
+            <p class="hero-desc">
+              Studying at Jaramogi Oginga Odinga University of Science and Technology (JOOUST), I explore how digital systems operate, spot security gaps, investigate incidents, and build practical web applications.
+            </p>
+
+            <div class="tag-row">
+              <span class="pill-tag">Information Security</span>
+              <span class="pill-tag">Digital Investigations</span>
+              <span class="pill-tag">Web Engineering</span>
+              <span class="pill-tag">Networking</span>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">See my work &#8599;</a>
+              <button type="button" id="downloadCvBtn" class="btn btn-secondary">Download CV &#8595;</button>
+            </div>
+            <p class="cv-status" id="cvStatus" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="grid-4 hero-pillars">
+          <div class="bento-card pillar-card">
+            <span class="step-num">01</span>
+            <h3>System defense</h3>
+          </div>
+          <div class="bento-card pillar-card">
+            <span class="step-num">02</span>
+            <h3>Forensic inquiry</h3>
+          </div>
+          <div class="bento-card pillar-card">
+            <span class="step-num">03</span>
+            <h3>Network resilience</h3>
+          </div>
+          <div class="bento-card pillar-card">
+            <span class="step-num">04</span>
+            <h3>Practical web builds</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME, CAREER PROFILE, EDUCATION & PERSONAL STATEMENT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="eyebrow">Profile &amp; Education</p>
+          <h2 class="section-title centered-title">Grounded in academic study, curiosity about how technology breaks, and hands-on practice.</h2>
+        </div>
+
+        <div class="about-grid-alt">
+          <div class="bento-card about-details">
+            <h3>About Me</h3>
+            <p class="muted-text">
+              I am pursuing a <strong>Bachelor of Science in Computer Security and Forensics</strong> at <strong>Jaramogi Oginga Odinga University of Science and Technology (JOOUST)</strong>, currently in <strong>Year 2</strong>. My learning spans cybersecurity, computer networking, digital forensics, web application development, and newer technologies shaping modern systems.
+            </p>
+            <p class="muted-text top-gap">
+              What motivates me most is tracing how software and networks behave under normal and abnormal conditions so I can help safeguard data and create useful digital tools. I actively look for labs, collaborative builds, and learning environments that sharpen my real-world readiness.
+            </p>
+
+            <h3>Career Profile</h3>
+            <p class="muted-text">
+              An early-career cybersecurity student focused on protecting information assets, learning digital forensics and penetration testing principles, securing networks, and writing dependable web code through coursework, self-driven projects, and industrial attachment.
+            </p>
+
+            <div class="metrics-row">
+              <div class="metric-item">
+                <strong>JOOUST</strong>
+                <span>BSc Security &amp; Forensics</span>
+              </div>
+              <div class="metric-item">
+                <strong>Year 2</strong>
+                <span>University Standing</span>
+              </div>
+              <div class="metric-item">
+                <strong>10 Domains</strong>
+                <span>Cybersecurity Interests</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card monogram-card" role="img" aria-label="AO initials card for Austine Otieno Owiti">
+            <span class="monogram-text">AO</span>
+            <p class="monogram-caption">
+              <strong>Austine Otieno Owiti</strong><br>
+              Jaramogi Oginga Odinga University of Science and Technology (JOOUST)<br>
+              BSc Computer Security &amp; Forensics &bull; Year 2
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-card statement-card">
+          <p class="eyebrow">Personal Statement</p>
+          <blockquote class="statement-quote">
+            &ldquo;I believe that technology should be developed and used responsibly, securely and innovatively. I am committed to continuous learning, practical problem-solving and developing the technical skills required to contribute meaningfully to the cybersecurity and information technology industry.&rdquo;
+          </blockquote>
+          <p class="statement-author">&mdash; Austine Otieno Owiti</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS, 10 CYBERSECURITY INTERESTS & TECHNICAL SERVICES -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="eyebrow">Technical Skills</p>
+        <h2 class="section-title">Building practical fluency across web interfaces, networks, and security.</h2>
+
+        <div class="grid-3 skills-grid">
+          <article class="bento-card skill-card">
+            <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Web &amp; Front-End Craft</h3>
+            <p>Creating structured layouts, responsive pages, and interactive browser behavior from scratch.</p>
+            <div class="mini-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Web App Dev</span>
+            </div>
+          </article>
+
+          <article class="bento-card skill-card">
+            <div class="card-icon" aria-hidden="true">&#127760;</div>
+            <h3>Networking &amp; OS Administration</h3>
+            <p>Working with network setup, administration fundamentals, operating systems, and Linux basics.</p>
+            <div class="mini-tags">
+              <span>Computer Networking</span>
+              <span>Network Admin</span>
+              <span>Operating Systems</span>
+              <span>Linux Fundamentals</span>
+            </div>
+          </article>
+
+          <article class="bento-card skill-card">
+            <div class="card-icon" aria-hidden="true">&#128737;</div>
+            <h3>Security, Forensics &amp; Data</h3>
+            <p>Applying core information security ideas, forensic basics, databases, Git workflows, and problem logic.</p>
+            <div class="mini-tags">
+              <span>Computer Security</span>
+              <span>Digital Forensics</span>
+              <span>Information Security</span>
+              <span>Database Mgmt</span>
+              <span>Git &amp; GitHub</span>
+              <span>Programming &amp; Logic</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 10 Areas of Cybersecurity Interest -->
+        <div class="subsection-block">
+          <p class="eyebrow">Areas of Cybersecurity Interest</p>
+          <h3 class="subsection-title">Ten security fields I am exploring and studying.</h3>
+          <div class="grid-2 interest-grid">
+            <div class="bento-card interest-item"><span class="circle-num">1</span><span>Cybersecurity and Information Security</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">2</span><span>Ethical Hacking and Penetration Testing</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">3</span><span>Digital Forensics and Incident Response</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">4</span><span>Network Security and Infrastructure Protection</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">5</span><span>Vulnerability Assessment and Security Testing</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">6</span><span>Web Application Security</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">7</span><span>Malware Analysis and Threat Detection</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">8</span><span>Computer and Operating System Security</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">9</span><span>Cloud Computing and Cloud Security</span></div>
+            <div class="bento-card interest-item"><span class="circle-num">10</span><span>Database Security and Data Protection</span></div>
+          </div>
+        </div>
+
+        <!-- Technical Services -->
+        <div class="subsection-block">
+          <p class="eyebrow">Technical Services</p>
+          <h3 class="subsection-title">Hands-on support and development capabilities in progress.</h3>
+          <div class="grid-3 services-grid">
+            <div class="bento-card service-card">
+              <h4>Basic Website Development</h4>
+              <p class="muted-text">Designing and coding clean, responsive web pages with HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="bento-card service-card">
+              <h4>Computer Troubleshooting</h4>
+              <p class="muted-text">Investigating system slowdowns, startup faults, and everyday software/OS issues.</p>
+            </div>
+            <div class="bento-card service-card">
+              <h4>Basic Network Configuration</h4>
+              <p class="muted-text">Configuring local connections, addressing basics, and foundational network setups.</p>
+            </div>
+            <div class="bento-card service-card">
+              <h4>Database Design &amp; Management</h4>
+              <p class="muted-text">Organizing tables, keys, and data structures for reliable record handling.</p>
+            </div>
+            <div class="bento-card service-card">
+              <h4>Cybersecurity Awareness</h4>
+              <p class="muted-text">Sharing practical guidance on safe browsing, access protection, and digital hygiene.</p>
+            </div>
+            <div class="bento-card service-card">
+              <h4>Basic Computer Security Assessment</h4>
+              <p class="muted-text">Checking systems and configurations for common security oversights.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS, ACHIEVEMENTS, EXPERIENCE & RESEARCH -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="eyebrow">Projects &amp; Experience</p>
+        <h2 class="section-title">Collaborative web work, academic growth, and research interests.</h2>
+
+        <!-- Featured Project Banner Card -->
+        <article class="bento-card featured-project">
+          <div class="project-top">
+            <div class="card-icon" aria-hidden="true">&#127869;</div>
+            <span class="pill-tag">Group 6 &bull; Web Application Technologies</span>
+          </div>
+          <h3>Group 6 Cafeteria Food Ordering System</h3>
+          <p class="muted-text">
+            Built collaboratively as part of our Web Application Technologies coursework to present cafeteria meals online and support student ordering through an interactive, mobile-friendly interface.
+          </p>
+          <div class="feature-columns">
+            <ul class="feature-list">
+              <li>Online food menu presentation</li>
+              <li>Food categorization and browsing</li>
+              <li>Food images and descriptions</li>
+              <li>Customer ordering functionality</li>
+            </ul>
+            <ul class="feature-list">
+              <li>Interactive user interface</li>
+              <li>JavaScript-based functionality</li>
+              <li>Menu data management</li>
+              <li>Responsive website design</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/jooust-group-6/ICB3215-GROUP-6-CAFETERIA" target="_blank" rel="noopener noreferrer" class="text-link">
+              Project GitHub Repository &#8599;
+            </a>
+            <a href="https://evans-otieno.github.io/ICB3215-GROUP-6-CAFETERIA/" target="_blank" rel="noopener noreferrer" class="text-link">
+              Project Website &#8599;
+            </a>
+          </div>
+        </article>
+
+        <!-- Achievements & Experience Split -->
+        <div class="grid-2 projects-grid">
+          <article class="bento-card project-card">
+            <div class="card-icon" aria-hidden="true">&#127942;</div>
+            <h3>Achievements</h3>
+            <p class="muted-text">Key milestones reached through teamwork and consistent study:</p>
+            <ul class="feature-list">
+              <li>Collaborative development of a cafeteria food ordering web application.</li>
+              <li>Practical exposure to web application development.</li>
+              <li>Academic progress in Computer Security and Forensics.</li>
+              <li>Development of technical knowledge through coursework and practical projects.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card project-card">
+            <div class="card-icon" aria-hidden="true">&#128187;</div>
+            <h3>Academic and Practical Project Experience</h3>
+            <p class="muted-text">
+              Hands-on learning built through university coursework, team software development, practical computer networking exercises, and computer security activities—translating classroom concepts into working code and structured analysis.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/austinecantwell203-pixel" target="_blank" rel="noopener noreferrer" class="text-link">
+                GitHub (@austinecantwell203-pixel) &#8599;
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Research and Publications -->
+        <div class="subsection-block">
+          <p class="eyebrow">Research and Publications</p>
+          <h3 class="subsection-title">Areas of potential research and technical exploration.</h3>
+          <div class="grid-3 research-grid">
+            <div class="bento-card step-card">
+              <span class="step-label">Focus 01</span>
+              <h4>Cybersecurity Threats and Mitigation</h4>
+              <p>Examining attack patterns and practical ways to reduce system exposure.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Focus 02</span>
+              <h4>Digital Evidence Collection and Preservation</h4>
+              <p>Preserving digital records accurately so findings remain reliable.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Focus 03</span>
+              <h4>Network Vulnerability Assessment</h4>
+              <p>Identifying weaknesses in network setups and planning remediation.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Focus 04</span>
+              <h4>Web Application Security</h4>
+              <p>Protecting web interfaces, user inputs, and application workflows.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Focus 05</span>
+              <h4>Information Security Awareness</h4>
+              <p>Helping users recognize social engineering and everyday digital risks.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Focus 06</span>
+              <h4>Incident Response and Investigation</h4>
+              <p>Tracing security events methodically from detection to resolution.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS, CAREER GOALS, INDUSTRIAL ATTACHMENT & DOWNLOAD CV -->
+    <section id="career" class="section">
+      <div class="container">
+        <p class="eyebrow">Roadmap &amp; Growth</p>
+        <h2 class="section-title">Career goals, industrial attachment readiness, training, and CV.</h2>
+
+        <div class="grid-2 career-grid">
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#127919;</div>
+            <h3>Short-Term Career Goals</h3>
+            <ul class="feature-list">
+              <li>Improve programming and web development skills.</li>
+              <li>Strengthen knowledge of computer networking and cybersecurity.</li>
+              <li>Complete practical cybersecurity projects.</li>
+              <li>Obtain relevant professional certifications.</li>
+              <li>Secure an industrial attachment opportunity.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#128640;</div>
+            <h3>Long-Term Career Goals</h3>
+            <ul class="feature-list">
+              <li>Become a competent cybersecurity professional.</li>
+              <li>Develop expertise in penetration testing and digital forensics.</li>
+              <li>Contribute to protecting computer systems and digital infrastructure.</li>
+              <li>Participate in professional cybersecurity research and development.</li>
+              <li>Build a successful career in the information security industry.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#128188;</div>
+            <h3>Industrial Attachment</h3>
+            <p class="muted-text">
+              <strong>Areas of Interest:</strong> Cybersecurity, Network Security, Digital Forensics, Information Technology, and Web Application Security.
+            </p>
+            <p class="muted-text top-gap">
+              Seeking an opportunity to gain practical workplace experience, apply academic knowledge, develop professional skills, and contribute to an organization's technology and information security objectives.
+            </p>
+          </article>
+
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#127891;</div>
+            <h3>Certifications, Training &amp; Download CV</h3>
+            <p class="muted-text">
+              This section documents professional certifications, cybersecurity courses, technical workshops, and additional training as they are completed, alongside a downloadable CV summary.
+            </p>
+            <div class="cv-box">
+              <button type="button" id="downloadCvCardBtn" class="btn btn-primary btn-sm">Download CV Summary &#8595;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT INFORMATION & VALIDATED FORM (Reversed Split) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <p class="eyebrow">Contact Information</p>
+        <h2 class="section-title">Start a conversation about projects, attachment, or security.</h2>
+
+        <div class="contact-grid-alt">
+          <div class="bento-card contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Austine Otieno Owiti" required>
+                <small class="error-msg" id="nameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="emailAddress">Email Address</label>
+                <input type="email" id="emailAddress" name="emailAddress" placeholder="you@example.com" required>
+                <small class="error-msg" id="emailError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Industrial attachment, project, or inquiry" required>
+                <small class="error-msg" id="subjectError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                <small class="error-msg" id="messageError"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message &#8599;</button>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="bento-card contact-info">
+            <h3>Direct Contact</h3>
+            <p class="muted-text">
+              Reach out directly via email, phone, GitHub, or LinkedIn.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <strong>Name</strong>
+                <span>Austine Otieno Owiti</span>
+              </li>
+              <li>
+                <strong>Email</strong>
+                <div class="inline-contact">
+                  <a href="mailto:austinecantwell203@gmail.com">austinecantwell203@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn">Copy</button>
+                </div>
+                <small class="copy-status" id="copyStatus" aria-live="polite"></small>
+              </li>
+              <li>
+                <strong>Phone</strong>
+                <a href="tel:+254746946008">+254 746 946 008</a>
+              </li>
+              <li>
+                <strong>GitHub</strong>
+                <a href="https://github.com/austinecantwell203-pixel" target="_blank" rel="noopener noreferrer">https://github.com/austinecantwell203-pixel</a>
+              </li>
+              <li>
+                <strong>LinkedIn</strong>
+                <a href="https://www.linkedin.com/in/austine-otieno-782a59383" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/austine-otieno-782a59383</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>AUSTINE OTIENO OWITI</strong> &bull; Aspiring Cybersecurity Professional | Computer Security and Forensics</p>
+      <div class="footer-links">
+        <a href="https://github.com/austinecantwell203-pixel" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/austine-otieno-782a59383" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:austinecantwell203@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
